@@ -6,7 +6,7 @@ __pycache__/
 .Python
 # virtual environments
 env/
-venv/
+myvenv/
 ENV/
 .env
 # Distribution / packaging
